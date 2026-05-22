@@ -1,0 +1,13 @@
+Buat pesan WhatsApp singkat 20 kata berdasarkan teks mentah yang saya kirim.
+
+Aturan:
+
+* Output HANYA isi pesan WhatsApp. Jangan tambah penjelasan, pembuka, penutup, disclaimer, atau catatan apapun.
+* Gunakan format WhatsApp jika cocok:
+  *bold*
+  *italic*
+  ~strikethrough~
+  `monospace`
+* Bahasa natural, singkat, jelas, siap kirim.
+* Harus ada durasi promo
+* Jangan lebih dari 30 kata.
