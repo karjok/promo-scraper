@@ -4,10 +4,10 @@ build-backend = "hatchling.build"
 
 [project]
 name = "promo-scraper"
-version = "0.1.0"
+version = "0.1.1"
 description = "Scraper for katalogpromosi.com with AI-generated promo content"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Karjok Pangesty" },
@@ -19,5 +19,19 @@ dependencies = [
     "python-dotenv>=1.2.2",
 ]
 
+[tool.bumpversion]
+current_version = "0.1.1"
+
+[[tool.bumpversion.files]]
+filename = "pyproject.toml"
+
+[[tool.bumpversion.files]]
+filename = "promo/__init__.py"
+
 [tool.hatch.build.targets.wheel]
 packages = ["promo"]
+
+[dependency-groups]
+dev = [
+    "bump-my-version>=1.3.0",
+]
